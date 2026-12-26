@@ -15,12 +15,18 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Welcome!",
-  description: "Online Portfolio Created By Inuka Silva",
+  description: "Inuka Silva's Amazing Portfolio",
 };
 
 const nippoBold = localFont({
   src: "../fonts/Nippo-Bold.woff2",
   variable: "--font-nippo-bold",
+  display: "swap",
+})
+
+const satoshiLight = localFont({
+  src: "../fonts/Satoshi-Light.woff2",
+  variable: "--font-satoshi-light",
   display: "swap",
 })
 
@@ -35,6 +41,7 @@ export default function RootLayout({
         className={`${geistMono.variable} 
           ${geistSans.variable} 
           ${nippoBold.variable} 
+          ${satoshiLight.variable} 
           antialiased`}
       >
         <link rel="icon" href="assets/icon.png" type="image/png" sizes="32x32" />

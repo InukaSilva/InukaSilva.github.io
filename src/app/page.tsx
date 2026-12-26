@@ -100,7 +100,7 @@ export default function Home() {
       <div className="flex w-full h-full justify-center items-center">
         <div className="flex flex-col max-w-200 p-4 gap-4 text-2xl">
           <p className="font-bold">Welcome! My name is Inuka Silva.</p>
-          <p>I am currently a student studying engineering at McMaster University. I am interested in Robotics, 
+          <p>I am currently a student studying Mechatronics engineering at McMaster University. I am interested in Robotics, 
             Space, and Control Systems.
           </p>
           <p>
