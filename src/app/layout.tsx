@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Welcome!",
-  description: "Inuka Silva's Amazing Portfolio",
+  description: "Inuka Silva's Portfolio",
 };
 
 const nippoBold = localFont({
