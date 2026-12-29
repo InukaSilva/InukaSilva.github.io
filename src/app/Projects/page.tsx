@@ -73,16 +73,16 @@ export default function Home() {
             </div>
             <div className="flex flex-row gap-5 p-3">
               <a href="https://github.com/InukaSilva">
-                  GitHub ↗
+                  [GitHub]
               </a>
               <a href="https://inuka-silva.itch.io/">
-                  Itch.io ↗
+                  [Itch.io]
               </a>
               <a href="https://devpost.com/InukaSilva?">
-                  DevPost ↗
+                  [DevPost]
               </a>
               <a href="https://maple-soybean-8d1.notion.site/Inuka-Silva-2d537ada6f4481779e6de8f5b947e360">
-                  Course Work ↗
+                  [Course Work]
               </a>
             </div>
           </div>

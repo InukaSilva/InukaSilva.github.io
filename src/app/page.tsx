@@ -9,7 +9,7 @@ export default function Home() {
   return (
     <div className="flex w-screen h-screen flex-col items-center justify-center">
       <div className="flex justify-center">
-        <div className="flex flex-row gap-5">
+        <div className="flex flex-row gap-5 text-lg">
           <a href="/Projects" className="transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
             [Projects]
           </a>
@@ -19,7 +19,7 @@ export default function Home() {
           <a href="/Gallery" className="transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
             [Gallery]
           </a>
-          <a href="/Current" className="transition-colors hover:text-[#7596d6]  hover:font-bolddark:hover:text-[#cc95e0]">
+          <a href="/Current" className="transition-colors hover:text-[#7596d6]  hover:font-bold dark:hover:text-[#cc95e0]">
             [Current]
           </a>
           <a href="mailto:Inukasilva@outlook.com" className="transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
@@ -33,14 +33,14 @@ export default function Home() {
       <div className="hidden dark:flex justify-center border-2 border-[#393e48]">
         <Image src="/assets/banner.png" loading="lazy" width={709} height={845} alt="Youtube"/>
       </div>
-      <div className="flex flex-col justify-baseline p-1">
+      <div className="flex flex-col justify-baseline p-1 text-lg">
         <p className="font-bold">
           Inuka Silva
         </p>
         <p>
           /inukə/ · noun
         </p>
-        <p className="max-w-160">A student studying Mechatronics Engineering at McMaster University and interested in Space, Robotics, and Autonomous Systems.
+        <p className="max-w-165">A student studying Mechatronics Engineering at McMaster University and interested in <b>Space</b>, <b>Robotics</b>, and <b>Autonomous Systems</b>.
          Looking for summer 2027 internships and URA positions.
         </p>
         <div className="flex flex-row justify-center p-10">
