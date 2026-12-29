@@ -42,7 +42,7 @@ export default function Home() {
                   [PABLO]
                 </div>
                 <div>
-                  Presitation Practice Project created for QHacks 2025, winning Most Chaotic Hack.
+                  Presitation Practice Feedback tool created for QHacks 2025, winning Most Chaotic Hack.
                 </div>
             </a>
             <a href="https://github.com/InukaSilva/Spotify_Gesture_Control" className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
