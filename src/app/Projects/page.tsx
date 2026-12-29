@@ -11,9 +11,9 @@ export default function Home() {
   return (
    <div className="flex w-screen h-screen flex-col">
     <div className="flex flex-row justify-start p-4 text-lg gap-5">
-      <a href="/" className="transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
+      <Link href="/" className="transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
         [Home]
-      </a>
+      </Link>
       <a href="https://github.com/InukaSilva?tab=repositories" className="transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
         [GitHub]
       </a>
