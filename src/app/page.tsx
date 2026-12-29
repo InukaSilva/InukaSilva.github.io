@@ -40,8 +40,8 @@ export default function Home() {
         <p>
           /inukə/ · noun
         </p>
-        <p className="max-w-160">Student studying Mechatronics Engineering at McMaster University. Interested in Space, Robotics, and Autonomous Systems.
-         Looking for summer 2027 internships and URA positions
+        <p className="max-w-160">A student studying Mechatronics Engineering at McMaster University and interested in Space, Robotics, and Autonomous Systems.
+         Looking for summer 2027 internships and URA positions.
         </p>
         <div className="flex flex-row justify-center p-10">
             <a href="/assets/resume.pdf" rel="noopener noreferrer" className="transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
