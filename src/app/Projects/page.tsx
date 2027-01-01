@@ -27,8 +27,8 @@ export default function Home() {
         [Course Work]
       </a>
     </div>
-    <div className="flex flex-col justify-center items-center p-1">
-      <div className="flex flex-row p-4">
+    <div className="flex flex-col  items-center p-1">
+      <div className="flex flex-row p-4 ">
         <a href="https://inukasilva.github.io/Devlog/Projects/SO101-Arm/" className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
           <div className="font-semibold">
             SO-101 Arm - Personal Project ↗
