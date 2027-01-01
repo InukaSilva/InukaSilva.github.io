@@ -31,7 +31,7 @@ export default function Home() {
       <div className="flex flex-row p-4 w-max-165">
         <a href="https://inukasilva.github.io/Devlog/Projects/SO101-Arm/" className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
           <div className="font-semibold">
-            SO-101 Arm - Personal Project
+            SO-101 Arm - Personal Project ↗
           </div>
           <div>
             Trained a VLA imitation learning model using the LeRobot SO-101 robotic arm. The arm was trained to pick up a rubber duck in a given area
@@ -177,7 +177,7 @@ export default function Home() {
       <div className="flex flex-row p-4 w-max-165">
         <div className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
           <div className="font-semibold">
-            Cryo - Club/Team ↗
+            Cryo - Club/Team
           </div>
           <div>
             FRC team 1305's 2024 Robot. Wrote code and helped to prototype and fabricate the robot. Implimented autonomous routines using motion
@@ -191,7 +191,7 @@ export default function Home() {
           className=" justify-end border-2 border-[#cdc9c2] dark:border-[#393e48]"/>
       </div>
       <div className="flex flex-row p-4 w-max-165">
-        <div className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
+        <a href="/assets/vector.pdf"  className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
           <div className="font-semibold">
             Vector - Club/Team ↗
           </div>
@@ -200,7 +200,7 @@ export default function Home() {
             profiling and path following, triple modular redudancy for motor encoders, as well as PID control loops for arms. Placed 2nd at ONT 
             District Newmarket Complex Event, and 1st at ONT District North Bay Event as well as winning the Innovation in Control award.
           </div>
-        </div>
+        </a>
         <Image src="/assets/projects/Vector.JPG"
           loading="lazy" width={350} height={100} 
           alt="End Effector" 
@@ -209,7 +209,7 @@ export default function Home() {
       <div className="flex flex-row p-4 w-max-165">
         <div className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
           <div className="font-semibold">
-            Yeti - Club/Team ↗
+            Yeti - Club/Team
           </div>
           <div>
             FRC team 1305's 2022 Robot. Wrote code and helped to prototype and fabricate the robot. Implimented autonomous routines, multiple subsystems,
