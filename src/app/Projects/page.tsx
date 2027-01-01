@@ -103,6 +103,22 @@ export default function Home() {
         </video>
       </div>
       <div className="flex flex-row p-4">
+        <a href="https://maple-soybean-8d1.notion.site/Project-One-1P13-Robotic-End-Effector-System-2d537ada6f44818398a8fb605de11f14" className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
+          <div className="font-semibold">
+            Robotic Arm Pick-and-Place Gripper - Course Work ↗
+          </div>
+          <div className="max-w-165 min-w-80">
+            Designed, fabricated, and tested a end effector for a Quanser Q-arm to allow it to pick and place a variety of uniquely 
+            shaped objects. The arm was then linked with a python storage system which allowed users to place orders for objects using
+            a barcode scanner.
+          </div>
+        </a>
+        <Image src="/assets/projects/1P13_End_Effector.png"
+          loading="lazy" width={300} height={100} 
+          alt="End Effector" 
+          className=" justify-end border-2 border-[#cdc9c2] dark:border-[#393e48]"/>
+      </div>
+      <div className="flex flex-row p-4">
         <a href="https://devpost.com/software/presentation-feedback" className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
           <div className="font-semibold">
             PABLO - Hackathon ↗
@@ -122,22 +138,6 @@ export default function Home() {
             loading="lazy"
             className="shrink-0 border-2 border-[#cdc9c2] dark:border-[#393e48]"
           />
-      </div>
-      <div className="flex flex-row p-4">
-        <a href="https://maple-soybean-8d1.notion.site/Project-One-1P13-Robotic-End-Effector-System-2d537ada6f44818398a8fb605de11f14" className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
-          <div className="font-semibold">
-            Robotic Arm Pick-and-Place Gripper - Course Work ↗
-          </div>
-          <div className="max-w-165 min-w-80">
-            Designed, fabricated, and tested a end effector for a Quanser Q-arm to allow it to pick and place a variety of uniquely 
-            shaped objects. The arm was then linked with a python storage system which allowed users to place orders for objects using
-            a barcode scanner.
-          </div>
-        </a>
-        <Image src="/assets/projects/1P13_End_Effector.png"
-          loading="lazy" width={300} height={100} 
-          alt="End Effector" 
-          className=" justify-end border-2 border-[#cdc9c2] dark:border-[#393e48]"/>
       </div>
       <div className="flex flex-row p-4">
         <a href="https://github.com/InukaSilva/Spotify_Gesture_Control" className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
