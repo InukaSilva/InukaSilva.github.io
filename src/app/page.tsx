@@ -28,10 +28,10 @@ export default function Home() {
         </div>
       </div>
       <div className="flex justify-center border-2 border-[#cdc9c2] dark:hidden">
-        <Image src="/assets/banner_2.png" loading="lazy" width={709} height={845} alt="Youtube"/>
+        <Image src="/assets/banner_2.png" loading="lazy" width={709} height={845} alt="Banner_Light"/>
       </div>
       <div className="hidden dark:flex justify-center border-2 border-[#393e48]">
-        <Image src="/assets/banner.png" loading="lazy" width={709} height={845} alt="Youtube"/>
+        <Image src="/assets/banner.png" loading="lazy" width={709} height={845} alt="Banner_Dark"/>
       </div>
       <div className="flex flex-col justify-baseline p-1 text-lg">
         <p className="font-bold">
@@ -65,7 +65,7 @@ export default function Home() {
           <a href="https://www.youtube.com/@Inuka_Silva"> 
             <Image src="/assets/Youtube.png" width={35} height={35} alt="Youtube"/>
           </a>
-          
+        
         </motion.div>
         <motion.div className="flex flex-col h-full p-1 items-baseline gap-3 font-mono"> 
           <p className="pt-5 font-bold">
