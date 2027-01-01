@@ -172,7 +172,7 @@ export default function Home() {
         <Image src="/assets/projects/PID_Visualizer.png"
           loading="lazy" width={400} height={100} 
           alt="End Effector" 
-          className="justify-end border-2 border-[#cdc9c2] dark: border-[#393e48]"/>
+          className="justify-end border-2 border-[#cdc9c2] dark:border-[#393e48]"/>
       </div>
       <div className="flex flex-row p-4 w-max-165">
         <div className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
