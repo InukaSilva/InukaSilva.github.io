@@ -63,7 +63,7 @@ export default function Home() {
         <Image src="/assets/projects/Sequential_Logic_Multisim.png"
           loading="lazy" width={400} height={100} 
           alt="Sequential_Logic_Multisim" 
-          className=" justify-end border-2 border-[#cdc9c2] dark:border-border-[#393e48]"/>
+          className=" justify-end border-2 border-[#cdc9c2] dark:border-[#393e48]"/>
       </div>
       <div className="flex flex-row p-4 w-max-165">
         <a href="https://devpost.com/software/shower-cxbfr9" className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
@@ -80,7 +80,7 @@ export default function Home() {
         <Image src="/assets/projects/Ranked_Showers.png"
           loading="lazy" width={400} height={100} 
           alt="Ranked_Shower_Device" 
-          className=" justify-end border-2 border-[#cdc9c2] dark:border-border-[#393e48]"/>
+          className=" justify-end border-2 border-[#cdc9c2] dark:border-[#393e48]"/>
       </div>
       <div className="flex flex-row p-4 w-max-165">
         <a href="https://maple-soybean-8d1.notion.site/Project-Three-1P13-Client-Solution-2d937ada6f44805d963dd0a00615b7f0" className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
@@ -137,7 +137,7 @@ export default function Home() {
         <Image src="/assets/projects/1P13_End_Effector.png"
           loading="lazy" width={300} height={100} 
           alt="End Effector" 
-          className=" justify-end border-2 border-[#cdc9c2] dark:border-border-[#393e48]"/>
+          className=" justify-end border-2 border-[#cdc9c2] dark:border-[#393e48]"/>
       </div>
       <div className="flex flex-row p-4 w-max-165">
         <a href="https://github.com/InukaSilva/Spotify_Gesture_Control" className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
@@ -172,7 +172,7 @@ export default function Home() {
         <Image src="/assets/projects/PID_Visualizer.png"
           loading="lazy" width={400} height={100} 
           alt="End Effector" 
-          className="justify-end border-2 border-[#cdc9c2] dark: border-border-[#393e48]"/>
+          className="justify-end border-2 border-[#cdc9c2] dark: border-[#393e48]"/>
       </div>
       <div className="flex flex-row p-4 w-max-165">
         <div className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
@@ -188,7 +188,7 @@ export default function Home() {
         <Image src="/assets/projects/Cyro.JPG"
           loading="lazy" width={350} height={100} 
           alt="End Effector" 
-          className=" justify-end border-2 border-[#cdc9c2] dark:border-border-[#393e48]"/>
+          className=" justify-end border-2 border-[#cdc9c2] dark:border-[#393e48]"/>
       </div>
       <div className="flex flex-row p-4 w-max-165">
         <div className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
@@ -204,7 +204,7 @@ export default function Home() {
         <Image src="/assets/projects/Vector.JPG"
           loading="lazy" width={350} height={100} 
           alt="End Effector" 
-          className=" justify-end border-2 border-[#cdc9c2] dark:border-border-[#393e48]"/>
+          className=" justify-end border-2 border-[#cdc9c2] dark:border-[#393e48]"/>
       </div>
       <div className="flex flex-row p-4 w-max-165">
         <div className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
@@ -219,7 +219,7 @@ export default function Home() {
         <Image src="/assets/projects/Yeti.JPG"
           loading="lazy" width={350} height={100} 
           alt="End Effector" 
-          className=" justify-end border-2 border-[#cdc9c2] dark:border-border-[#393e48]"/>
+          className=" justify-end border-2 border-[#cdc9c2] dark:border-[#393e48]"/>
       </div>
     </div>
   </div>
