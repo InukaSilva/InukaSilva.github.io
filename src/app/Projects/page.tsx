@@ -167,6 +167,7 @@ export default function Home() {
           <div>
             Visualizer created to see the impacts of PID gains. Plots a robot's position over time given a target position. Main focus was to understand
             the math behind the feedback control loop. App is hosted using streamlit.
+          </div>
         </a>
         <Image src="/assets/projects/PID_Visualizer.png"
           loading="lazy" width={400} height={100} 
