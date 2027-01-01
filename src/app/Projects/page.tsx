@@ -66,23 +66,6 @@ export default function Home() {
           className=" justify-end border-2 border-[#cdc9c2] dark:border-[#393e48]"/>
       </div>
       <div className="flex flex-row p-4">
-        <a href="https://devpost.com/software/shower-cxbfr9" className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
-          <div className="font-semibold">
-            Ranked Showers - Hackathon ↗
-          </div>
-          <div className="max-w-165 min-w-80"> 
-            Gamified Showering Project created for DeltaHacks 12, winning Best Use of Solana. Using a Raspberry Pi, 
-            and a combination of sensors (temperature, humidity, ultra sonic) and periodic audio testing via Gemni Flash 2.5 
-            to validate if the user is showering. Then created a blockchain leaderboard where being cleanliness, health, and environmentally 
-            friendly are the metric of measurement.
-          </div>
-        </a>
-        <Image src="/assets/projects/Ranked_Showers.png"
-          loading="lazy" width={400} height={100} 
-          alt="Ranked_Shower_Device" 
-          className=" justify-end border-2 border-[#cdc9c2] dark:border-[#393e48]"/>
-      </div>
-      <div className="flex flex-row p-4">
         <a href="https://maple-soybean-8d1.notion.site/Project-Three-1P13-Client-Solution-2d937ada6f44805d963dd0a00615b7f0" className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
           <div className="font-semibold">
             Pneumatic Assistive Watering Can - Course Work ↗
@@ -101,6 +84,24 @@ export default function Home() {
         >
         <source src="/assets/projects/1P13_Client_Solution.mp4" type="video/mp4"/>
         </video>
+      </div>
+
+      <div className="flex flex-row p-4">
+        <a href="https://devpost.com/software/shower-cxbfr9" className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
+          <div className="font-semibold">
+            Ranked Showers - Hackathon ↗
+          </div>
+          <div className="max-w-165 min-w-80"> 
+            Gamified Showering Project created for DeltaHacks 12, winning Best Use of Solana. Using a Raspberry Pi, 
+            and a combination of sensors (temperature, humidity, ultra sonic) and periodic audio testing via Gemni Flash 2.5 
+            to validate if the user is showering. Then created a blockchain leaderboard where being cleanliness, health, and environmentally 
+            friendly are the metric of measurement.
+          </div>
+        </a>
+        <Image src="/assets/projects/Ranked_Showers.png"
+          loading="lazy" width={400} height={100} 
+          alt="Ranked_Shower_Device" 
+          className=" justify-end border-2 border-[#cdc9c2] dark:border-[#393e48]"/>
       </div>
       <div className="flex flex-row p-4">
         <a href="https://maple-soybean-8d1.notion.site/Project-One-1P13-Robotic-End-Effector-System-2d537ada6f44818398a8fb605de11f14" className="flex flex-col flex-start items-start p-5 transition-colors hover:text-[#7596d6] hover:font-bold dark:hover:text-[#cc95e0]">
